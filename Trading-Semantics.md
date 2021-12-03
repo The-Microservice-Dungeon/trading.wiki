@@ -1,7 +1,7 @@
 ### Special Items
 
 #### How many? 
-Multiple robots per round.
+1 per robot per round.
 
 #### Why?
 To prevent price manipulation through a single robot.
