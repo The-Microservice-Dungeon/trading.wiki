@@ -3,8 +3,6 @@
 * **PLAYER** can buy **ROBOTS** **EVERYWHERE** which spawns at the **PLAYER** **SPAWN**
 * **RESOURCE** can be sold at **SPAWN** and **SPACESTATION**
 
-#### Spacestations
-
 ### Special Items
 | Value                  | Name                        | Beschreibung                |
 |------------------------|-----------------------------|-----------------------------|
