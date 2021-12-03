@@ -1,0 +1,1 @@
+The following describes how the Trading Service calculates the prices of the items for each round. The underlying calculations and parameters are listed and described.
