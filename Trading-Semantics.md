@@ -1,11 +1,13 @@
 ### Special Items
 **Count:** 1 per robot per round.
+
 **Reason:** To prevent price manipulation through a single robot.
 
 
 ### Robots
 
 **Count:** Multiple robots per round.
+
 **Reason:** Buying a robot should not be bound to an existing robot. You can buy as many robots as you have money. 
 
 
