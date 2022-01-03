@@ -4,8 +4,9 @@ https://github.com/The-Microservice-Dungeon/trading/blob/main/swagger/v1/swagger
 https://github.com/The-Microservice-Dungeon/trading/blob/main/swagger/v1/asyncAPI.yaml
 ### Coders
 * Jona Siebel
-* Kevin Röttel
+* krö
 * tki
+
 Architects
 * Thomas Lang 
 * TimP
