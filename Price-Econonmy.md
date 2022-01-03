@@ -3,7 +3,14 @@ The special items and the resources in the game will have a simulated economy.
 This means that the prices will be adjusted according to a different parameters.
 
 Every item and resource has an own economy entity.
-An economy constists of a buy/sell-history and a stock/demand. The item-stock will not influence the amount of items that can be bought. Same for the resource-demand. It will not influence how many resources can be selled. They are only a virtual parameter to simulate the price adjustments. Additionally there is another parameter that determines a time range, over which should be analyzed.
+An economy constists of a buy/sell-history and a stock/demand. The item-stock will not influence the amount of items that can be bought. Same for the resource-demand. It will not influence how many resources can be selled. They are only a virtual parameter to simulate the price adjustments. Additionally there is another parameter that determines a time range, over which the history should be analyzed.
+
+This economy basically implements a very easy form of price adjustments:<br>
+_more items are bought => less stock => price high<br>_
+_less items are bought => more stock => price low<br>_
+
+_more resources are selled => less demand => price low<br>_
+_less resources are selled => more demand => price high<br>_
 
 These economies will calculate new prices after every command-execution.
 The prices will then be published through their corresponding events.
