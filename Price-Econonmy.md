@@ -52,6 +52,7 @@ Example 2:
 
 => price will be changed by a factor of 1,5
 
-As mentioned before, the items get an additional factor for an adjustment according to the current length of the game. This is to ensure that i.e. a nuke will not be spammed everwhere due to its "cheapness" in the endgame.
+As mentioned before, the items get an additional factor for an adjustment according to the current length of the game. This is to ensure that items will not be spammed everwhere due to their "cheapness" in the endgame.
+> roundAdjust = floor(200 * (1 / (1 + e^(-0,014 * currentRound) * 199)))
 
 
