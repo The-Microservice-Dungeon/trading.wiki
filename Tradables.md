@@ -34,4 +34,3 @@
 | MINING_STRENGTH_N | Mining Strength Level N=1-5 Upgrade |
 | ENERGY_CAPACITY_N | Energy Capacity Level N=1-5 Upgrade |
 | ENERGY_REGEN_N    | Energy Regen Level N=1-5 Upgrade    |
-| SCOUNTING_N       | Scouting Level Level N=1-5 Upgrade  |
