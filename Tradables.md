@@ -1,7 +1,7 @@
 ### Trading Places
-* **PLAYER** can buy **SPECIAL ITEM** and **UPGRADES** with a **ROBOT** at **SPAWN** and **SPACESTATION**
-* **PLAYER** can buy **ROBOTS** **EVERYWHERE** which spawns at the **PLAYER** **SPAWN**
-* **RESOURCE** can be sold at **SPAWN** and **SPACESTATION**
+* **PLAYER** can buy **SPECIAL ITEM** and **UPGRADES** with a **ROBOT** at **SPACESTATION**
+* **PLAYER** can buy **ROBOTS** **EVERYWHERE** which spawns at a random **SPACESTATION**
+* **RESOURCE** can be sold at **SPACESTATION**
 
 ### Special Items
 | Value                  | Name                        | Beschreibung                                                    |
