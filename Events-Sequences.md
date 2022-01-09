@@ -1,5 +1,5 @@
 As can be seen in the AsyncAPI documentation, here is a list of the events thrown by Trading and examples of the payloads defined.
-![](https://the-microservice-dungeon.github.io/decisionlog/decisions/images/trading-event-sequence.png)
+![](https://the-microservice-dungeon.github.io/decisionlog/decisions/images/trading-events-sequence.png)
 
 ## Examples
 
@@ -7,25 +7,38 @@ As can be seen in the AsyncAPI documentation, here is a list of the events throw
 
 `{
   "playerId": "35184259-d156-4290-94ed-3a4b4f2c36f8",
-  "money": 0
+  "money": 1000
 }`
 
 ### current-item-prices
 
 `[
   {
-    "name": "string",
-    "price": 0
-  }
+    "name": "ROCKET",
+    "price": 100
+  },
+  {
+    "name": "NUKE",
+    "price": 200
+  },
+...
 ]`
 
 ### current-resource-prices
 
 `[
   {
-    "name": "string",
-    "price": 0
-  }
+    "name": "COAL",
+    "price": 10
+  },
+  {
+    "name": "IRON",
+    "price": 40
+  },
+  {
+    "name": "GOLD",
+    "price": 60
+  },
 ]`
 
 ### trades
