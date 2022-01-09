@@ -21,7 +21,12 @@ As can be seen in the AsyncAPI documentation, here is a list of the events throw
 
 ### current-resource-prices
 
-``
+`[
+  {
+    "name": "string",
+    "price": 0
+  }
+]`
 
 ### trades
 
